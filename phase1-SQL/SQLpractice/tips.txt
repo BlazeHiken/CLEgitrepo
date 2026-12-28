@@ -1,0 +1,9 @@
+psql -U postgres in terminal to start postgres
+enter password, its invisible
+psql -U postgres -d dbname to directly connect to existing db
+
+this is a SQL statement, needs semicolon
+CREATE DATABASE sql_learning; to make db
+
+this is a psql meta cmd, doesnt need semicolon
+\c sql_learning to connect to the db

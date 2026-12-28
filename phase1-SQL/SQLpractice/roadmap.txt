@@ -1,0 +1,15 @@
+Chapter	Coverage
+01	SQL command categories and database basics
+02	SELECT, DISTINCT, aliases, expressions
+03	WHERE and conditional operators
+04	ORDER BY, LIMIT, OFFSET
+05	Aggregate functions, GROUP BY, HAVING
+06	Joins
+07	Subqueries and CTEs
+08	Conditional expressions and NULL handling
+09	Set operations
+10	Window functions
+11	DDL, DML and constraints
+12	Transactions and database design
+13	Indexing and query optimization
+14	Advanced PostgreSQL and data engineering queries
