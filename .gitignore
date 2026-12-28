@@ -6,3 +6,4 @@ __pycache__/
 *.session.sql
 
 extra
+phase1-SQL/dataset/raw/*.csv
